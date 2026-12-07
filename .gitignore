@@ -1,0 +1,14 @@
+# 07/12/2026 — o deploy.sh faz "git add -A": nada abaixo pode ir para o ar
+# cópias de segurança de tela
+*.bak
+*.bak_*
+*.bak.*
+*.bak_pre*
+*.orig
+*_backup_pre*
+*backup_pre_*
+# temporários do programa do Supabase (traz dados da conta)
+supabase/
+.temp/
+# sistema
+.DS_Store
